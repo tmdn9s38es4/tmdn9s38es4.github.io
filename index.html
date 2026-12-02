@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>女性与狗产生不适当关系_动物行为科普_养宠安全指南</title>
+<meta name="description" content="犬伴科普官方平台，专注动物行为、养宠安全与家庭共处知识的原创视频品牌官网，提供专业高清内容与社区交流。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6b57'/%3E%3Ccircle cx='24' cy='26' r='7' fill='%23f4f1e8'/%3E%3Ccircle cx='44' cy='26' r='7' fill='%23f4f1e8'/%3E%3Cellipse cx='34' cy='42' rx='12' ry='9' fill='%23f4f1e8'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green:#2f6b57;
+  --green-dark:#1e4a3b;
+  --green-soft:#e6efe9;
+  --earth:#8a6f4e;
+  --earth-soft:#f2ebdf;
+  --paper:#f7f5ef;
+  --ink:#22302b;
+  --muted:#5f6f68;
+  --line:#d8ddd6;
+  --white:#ffffff;
+  --radius:14px;
+  --header-h:64px;
+  --announce-h:40px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding-left:1.2em}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{scroll-margin-top:calc(var(--header-h) + var(--announce-h) + 14px)}
+
+/* ---- 公告条 + 页头 吸顶 ---- */
+.sticky-top{position:sticky;top:0;z-index:90}
+.announce{
+  background:var(--green-dark);
+  color:#eaf3ee;
+  font-size:13.5px;
+  height:var(--announce-h);
+  display:flex;align-items:center;
+  overflow:hidden;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px}
+.announce .tag{
+  background:#f0b429;color:#3a2a00;font-weight:700;
+  padding:1px 9px;border-radius:20px;font-size:12px;white-space:nowrap;
+}
+.announce-track{overflow:hidden;white-space:nowrap;flex:1}
+.announce-track span{display:inline-block;animation:slide 26s linear infinite}
+@keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.announce-track span{animation:none}}
+.announce a{color:#ffe9a8}
+
+header.site-head{
+  background:rgba(247,245,239,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  height:var(--header-h);
+  display:flex;align-items:center;
+}
+.head-inner{display:flex;align-items:center;gap:18px;width:min(1180px,92%);margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.5px;color:var(--green-dark);white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:17px}
+nav.main-nav{display:flex;gap:4px;margin-left:8px}
+nav.main-nav a{padding:8px 12px;border-radius:8px;font-size:15px;color:var(--muted);transition:.2s}
+nav.main-nav a:hover{background:var(--green-soft);color:var(--green-dark)}
+.search-box{margin-left:auto;display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:30px;padding:4px 6px 4px 14px}
+.search-box input{border:0;outline:0;font-size:14px;width:170px;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--green);color:#fff;border-radius:22px;padding:5px 14px;font-size:13.5px}
+.btn-ghost{
+  border:1px solid var(--green);color:var(--green-dark);background:transparent;
+  padding:7px 16px;border-radius:22px;font-size:14px;font-weight:600;white-space:nowrap;
+}
+.btn-ghost:hover{background:var(--green-soft)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;width:40px;height:38px;font-size:19px;line-height:1;color:var(--green-dark)}
+.search-feedback{
+  position:absolute;margin-top:calc(var(--announce-h) + var(--header-h));
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  box-shadow:0 12px 30px rgba(30,74,59,.14);
+  padding:10px 14px;font-size:14px;display:none;max-width:320px;z-index:95;color:var(--ink)
+}
+@media (max-width:940px){
+  nav.main-nav{display:none;position:absolute;top:calc(var(--announce-h) + var(--header-h));left:0;right:0;background:#fff;flex-direction:column;padding:10px 5%;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(0,0,0,.08)}
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:12px 8px;border-radius:6px}
+  .menu-toggle{display:block;order:9}
+  .search-box{order:8;margin-left:auto}
+  .search-box input{width:110px}
+  .btn-ghost{display:none}
+}
+@media (max-width:520px){
+  .search-box input{width:78px}
+  .logo{font-size:16px}
+}
+
+/* ---- HERO 5:5 大幅图文 ---- */
+.hero{padding:42px 0 30px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero-copy .kicker{
+  display:inline-flex;align-items:center;gap:8px;background:var(--green-soft);color:var(--green-dark);
+  font-size:13px;font-weight:700;padding:5px 13px;border-radius:20px;letter-spacing:.4px;margin-bottom:18px;
+}
+.hero-copy h1{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.5px;color:var(--green-dark);margin-bottom:16px}
+.hero-copy .lead{font-size:17px;color:var(--muted);max-width:52ch}
+.hero-intro{
+  background:var(--white);border:1px solid var(--line);border-left:5px solid var(--earth);
+  border-radius:var(--radius);padding:18px 20px;margin:20px 0;font-size:15px;color:#3a4a44;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 24px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px;color:var(--green-dark);letter-spacing:-.5px}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{border:0;background:var(--green);color:#fff;padding:12px 24px;border-radius:26px;font-weight:700;font-size:15px;transition:.2s}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-1px)}
+.btn-earth{border:1px solid var(--earth);color:#6b543a;background:var(--earth-soft);padding:12px 22px;border-radius:26px;font-weight:600;font-size:15px}
+.btn-earth:hover{background:#eadfcb}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(30,74,59,.18);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);
+  border-radius:12px;padding:9px 14px;font-size:13px;font-weight:600;color:var(--green-dark);
+  box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-visual img{aspect-ratio:16/11}
+}
+
+/* ---- 通用板块 ---- */
+.section{padding:52px 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.section-head h2{font-size:clamp(21px,2.4vw,29px);color:var(--green-dark)}
+.section-head .sub{font-size:14px;color:var(--muted);max-width:60ch;margin-top:6px}
+.section-kicker{font-size:12.5px;letter-spacing:2px;color:var(--earth);font-weight:700;text-transform:uppercase;display:block;margin-bottom:8px}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---- 焦点 + 视频列表 ---- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+.focus-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 24px rgba(30,74,59,.07)}
+.focus-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-body{padding:20px 22px 22px}
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.chip{font-size:12px;background:var(--green-soft);color:var(--green-dark);padding:3px 10px;border-radius:14px;font-weight:600}
+.chip.earth{background:var(--earth-soft);color:#6b543a}
+.focus-body h3{font-size:20px;margin-bottom:8px}
+.focus-body p{font-size:14.5px;color:var(--muted)}
+.meta{font-size:12.5px;color:#7d8b84;display:flex;gap:14px;flex-wrap:wrap;margin:10px 0 14px}
+.ops{display:flex;gap:16px;align-items:center;border-top:1px dashed var(--line);padding-top:13px;flex-wrap:wrap}
+.op-btn{border:0;background:transparent;font-size:13.5px;color:var(--muted);display:inline-flex;align-items:center;gap:5px;padding:2px 0}
+.op-btn:hover{color:var(--green-dark)}
+.op-btn.liked{color:#d64550;font-weight:600}
+.fav-btn.saved{color:#d97706}
+
+.video-list{display:flex;flex-direction:column;gap:14px}
+.video-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  transition:.2s;display:flex;gap:16px;align-items:flex-start;
+}
+.video-item:hover{border-color:var(--green);box-shadow:0 8px 20px rgba(30,74,59,.09);transform:translateY(-2px)}
+.video-item .num{
+  flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);
+  display:grid;place-items:center;font-weight:800;font-size:14px;
+}
+.video-item h3{font-size:16.5px;margin-bottom:5px}
+.video-item p{font-size:13.5px;color:var(--muted);margin-bottom:7px}
+.video-item .meta{margin:6px 0 4px}
+@media (max-width:820px){.focus-grid{grid-template-columns:1fr}}
+
+/* ---- 深度解析 ---- */
+.analysis{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:34px clamp(20px,4vw,46px);box-shadow:0 10px 30px rgba(30,74,59,.06)}
+.analysis h2{font-size:clamp(22px,2.5vw,30px);color:var(--green-dark);margin-bottom:8px}
+.analysis .sub{color:var(--muted);font-size:14.5px;margin-bottom:26px}
+.analysis h3{font-size:18px;color:var(--green-dark);margin:26px 0 8px;padding-left:12px;border-left:4px solid var(--earth)}
+.analysis p{font-size:15px;color:#33443d}
+.analysis-list{background:var(--green-soft);border-radius:12px;padding:16px 20px;font-size:14.5px;margin:14px 0}
+.analysis-list li{margin-bottom:6px}
+
+/* ---- 专题 ---- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.topic{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.topic:hover{box-shadow:0 12px 28px rgba(30,74,59,.12);transform:translateY(-3px)}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.topic-body{padding:18px;flex:1;display:flex;flex-direction:column}
+.topic-body h3{font-size:17px;margin-bottom:7px}
+.topic-body p{font-size:13.5px;color:var(--muted);flex:1}
+.topic-body ol{font-size:13.5px;color:#3f514a;margin-top:10px;padding-left:1.1em}
+.topic-body ol li{margin-bottom:4px}
+.status{font-size:12px;color:var(--green-dark);background:var(--green-soft);border-radius:10px;padding:2px 9px;display:inline-block;margin-bottom:8px;font-weight:600}
+
+/* ---- 作者矩阵 双列简介 ---- */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.author-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:16px;transition:.2s}
+.author-card:hover{border-color:var(--green);box-shadow:0 10px 24px rgba(30,74,59,.1)}
+.avatar{
+  flex:0 0 auto;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;font-size:21px;color:#fff;letter-spacing:1px;
+}
+.a1{background:linear-gradient(135deg,#2f6b57,#5a9c82)}
+.a2{background:linear-gradient(135deg,#8a6f4e,#c1a37f)}
+.a3{background:linear-gradient(135deg,#3d6b8a,#7aa6c4)}
+.a4{background:linear-gradient(135deg,#7b5a7f,#b58fba)}
+.a5{background:linear-gradient(135deg,#a3543c,#d18a6c)}
+.author-card h3{font-size:16.5px;margin-bottom:3px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-card .field{font-size:12.5px;color:var(--earth);font-weight:600;margin-bottom:6px}
+.author-card p{font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.author-nums{font-size:12.5px;color:#6b7a73;display:flex;gap:14px;flex-wrap:wrap}
+.author-link{border:0;background:transparent;color:var(--green-dark);font-size:13px;font-weight:700;padding:0;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+
+/* ---- 评论 引用摘录 ---- */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.quote{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 22px 18px;position:relative;transition:.2s;
+}
+.quote:hover{box-shadow:0 10px 24px rgba(30,74,59,.09)}
+.quote::before{content:"“";position:absolute;top:6px;left:16px;font-size:44px;color:var(--green-soft);font-family:Georgia,serif;line-height:1}
+.quote p{position:relative;font-size:14.5px;color:#33443d;margin-top:14px}
+.quote .who{font-size:13px;color:var(--muted);margin-top:12px;display:flex;align-items:center;gap:9px}
+.mini-av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#fff;font-weight:700}
+.quote .dim{font-size:12px;color:#8b9891;margin-top:8px}
+
+/* ---- 辅助区 双栏 ---- */
+.aux-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:34px;align-items:start}
+@media (max-width:860px){.aux-grid{grid-template-columns:1fr}}
+.news-list{list-style:none;padding:0;margin:0}
+.news-list li{padding:14px 0;border-bottom:1px dashed var(--line);display:flex;gap:14px;align-items:baseline}
+.news-list .date{font-size:12.5px;color:var(--earth);font-weight:700;flex:0 0 auto;font-variant-numeric:tabular-nums}
+.news-list h3{font-size:15px;font-weight:600;margin:0}
+.news-list p{font-size:13px;color:var(--muted);margin:2px 0 0}
+.faq details{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:0;margin-bottom:10px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:13px 18px;font-size:14.5px;font-weight:600;color:var(--green-dark);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:19px;color:var(--earth);font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq details p{font-size:13.5px;color:var(--muted);padding:0 18px 15px;margin:0}
+.partner-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.partner{background:var(--earth-soft);border:1px solid #e2d5c2;border-radius:9px;padding:7px 13px;font-size:13px;color:#6b543a;font-weight:600}
+
+/* ---- 订阅/投稿条 ---- */
+.submit-banner{
+  background:linear-gradient(120deg,var(--green-dark),var(--green));
+  color:#eef6f1;border-radius:20px;padding:34px clamp(20px,4vw,44px);
+  display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:0 16px 36px rgba(30,74,59,.2);
+}
+.submit-banner h2{color:#fff;font-size:clamp(20px,2.3vw,27px);margin-bottom:6px}
+.submit-banner p{font-size:14.5px;color:#cfe2d8;margin:0;max-width:52ch}
+.submit-banner .btn-earth{background:#f0b429;border-color:#f0b429;color:#3a2a00;font-weight:700}
+.submit-banner .btn-earth:hover{background:#e2a613}
+
+/* ---- 页脚 ---- */
+footer.site-foot{background:#1b2c26;color:#b9c9c1;padding:50px 0 26px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:34px}
+.foot-grid h4{color:#fff;font-size:15px;margin-bottom:12px}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:8px}
+.foot-grid a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:12px}
+.foot-brand p{color:#93a89e;font-size:13.5px;max-width:34ch}
+.foot-bottom{border-top:1px solid #2e4239;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#82958b}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}}
+
+/* ---- Toast / 弹窗 ---- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1e4a3b;color:#fff;padding:11px 22px;border-radius:26px;font-size:14px;z-index:200;
+  transition:.3s;box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,34,29,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--white);border-radius:16px;max-width:460px;width:100%;padding:26px clamp(18px,4vw,30px);
+  box-shadow:0 26px 60px rgba(0,0,0,.3);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:.4}to{transform:translateY(0);opacity:1}}
+.modal h3{font-size:19px;color:var(--green-dark);margin-bottom:10px}
+.modal p{font-size:14px;color:var(--muted)}
+.modal .close-x{float:right;border:0;background:transparent;font-size:22px;line-height:1;color:#8b9891}
+.modal .btn-primary{margin-top:8px}
+.modal label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:14px;
+  font-family:inherit;outline:none;background:#fdfcf9;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--green)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--green);color:#fff;font-size:18px;display:none;place-items:center;
+  z-index:120;box-shadow:0 8px 20px rgba(30,74,59,.3);
+}
+#toTop.show{display:grid}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ========== 吸顶：公告条 + 页头 ========== -->
+<div class="sticky-top">
+  <div class="announce">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="announce-track">
+        <span>「家庭共处·犬只行为解读」第12期上线 · 新增《儿童与犬安全相处十条》 · 犬伴科普创作者招募开启报名 · 《城市养犬文明手册》高清版可下载 · 冬季犬只情绪观察指南已更新 · 「家庭共处·犬只行为解读」第12期上线 · 新增《儿童与犬安全相处十条》 · 犬伴科普创作者招募开启报名 · 《城市养犬文明手册》高清版可下载 · 冬季犬只情绪观察指南已更新 ·&nbsp;</span>
+      </div>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="logo" href="#top"><span class="mark">犬</span>犬伴科普</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#brand">品牌首屏</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#news">企业动态</a>
+      </nav>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索犬只行为内容" aria-label="搜索犬只行为内容">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="btn-ghost" id="submitBtn" type="button">投稿入口</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ========== S2 品牌首屏（5:5大幅图文） ========== -->
+<section class="hero" id="brand">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">官网 · 动物行为科普视频品牌</span>
+        <h1>女性与狗产生不适当关系</h1>
+        <p class="lead">一个把「人与犬如何安全、健康地共同生活」讲清楚的原创视频平台。我们以专业视角拆解误传、澄清行为边界，让每一次共处都有依据。</p>
+        <div class="hero-intro">
+          犬伴科普是深耕动物行为与养宠安全领域的视频内容品牌，官方网站持续运营原创高清节目、创作者社区与企业公开课。我们相信真实、专业、值得信赖的内容，能陪伴每一个家庭与犬只的日常；也用多元的表达，推动行业观察与用户至上的价值共识。
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><span>原创高清节目</span></div>
+          <div class="stat"><b>86 万</b><span>社区注册用户</span></div>
+          <div class="stat"><b>320 位</b><span>认证创作者</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#focus">观看精品内容</a>
+          <a class="btn-earth" href="#authors">认识创作者</a>
+          <button class="btn-earth" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 700'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e8f1ea'/%3E%3Cstop offset='1' stop-color='%23cfe2d6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='700' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='150' r='90' fill='%23f2e4c2'/%3E%3Crect x='0' y='520' width='800' height='180' fill='%232f6b57' opacity='.18'/%3E%3Cpath d='M120 540 Q260 420 400 540 T680 540' stroke='%232f6b57' stroke-width='10' fill='none' opacity='.35'/%3E%3Cellipse cx='335' cy='520' rx='118' ry='96' fill='%238a6f4e'/%3E%3Ccircle cx='300' cy='400' r='76' fill='%238a6f4e'/%3E%3Cpath d='M246 352 Q262 296 300 344 Z' fill='%236b543a'/%3E%3Cpath d='M356 344 Q394 296 412 356 Z' fill='%236b543a'/%3E%3Ccircle cx='278' cy='396' r='9' fill='%23f7f5ef'/%3E%3Ccircle cx='324' cy='396' r='9' fill='%23f7f5ef'/%3E%3Cellipse cx='301' cy='428' rx='17' ry='12' fill='%2322302b'/%3E%3Cpath d='M301 440 q0 18 -20 20' stroke='%2322302b' stroke-width='5' fill='none'/%3E%3Crect x='470' y='330' width='190' height='260' rx='24' fill='%23f7f5ef' opacity='.92'/%3E%3Crect x='494' y='366' width='142' height='12' rx='6' fill='%232f6b57'/%3E%3Crect x='494' y='396' width='112' height='9' rx='4' fill='%23a9c3b5'/%3E%3Crect x='494' y='418' width='132' height='9' rx='4' fill='%23a9c3b5'/%3E%3Crect x='494' y='440' width='96' height='9' rx='4' fill='%23a9c3b5'/%3E%3Ctext x='494' y='502' font-size='30' font-family='sans-serif' fill='%232f6b57'%3E%E2%9C%93%3C/text%3E%3Ctext x='536' y='502' font-size='19' font-family='sans-serif' fill='%235f6f68'%3E%E5%AE%89%E5%85%A8%E5%85%B1%E5%A4%84%3C/text%3E%3C/svg%3E" alt="犬伴科普品牌主视觉：田野中一只安静坐着的棕犬与一本养犬安全手册">
+        <div class="hero-badge">原创 · 正版 · 高清</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S3 焦点内容（一幅重点大图 + 文字列表） ========== -->
+<section class="section" id="focus">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">Focus</span>
+        <h2>焦点内容：把「不适当关系」讲成可执行的养犬知识</h2>
+        <p class="sub">围绕女性与狗产生不适当关系这一高频搜索词，我们不猎奇、不渲染，只做行为科学与安全边界的澄清。以下为重点推荐与近期精品内容。</p>
+      </div>
+      <a class="btn-ghost" href="#analysis">查看完整解析</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Crect width='720' height='405' fill='%231e4a3b'/%3E%3Ccircle cx='560' cy='90' r='120' fill='%232f6b57'/%3E%3Ccircle cx='170' cy='290' r='150' fill='%2323423a'/%3E%3Crect x='120' y='150' width='360' height='200' rx='16' fill='%23f7f5ef' opacity='.95'/%3E%3Crect x='148' y='182' width='210' height='14' rx='7' fill='%232f6b57'/%3E%3Crect x='148' y='214' width='160' height='10' rx='5' fill='%23b6cec1'/%3E%3Crect x='148' y='236' width='280' height='10' rx='5' fill='%23b6cec1'/%3E%3Crect x='148' y='258' width='230' height='10' rx='5' fill='%23b6cec1'/%3E%3Ccircle cx='160' cy='316' r='12' fill='%23f0b429'/%3E%3Ctext x='184' y='322' font-size='16' font-family='sans-serif' fill='%231e4a3b'%3E%E8%A1%8C%E4%B8%BA%E8%BE%B9%E7%95%8C%E6%BE%84%E6%B8%85%3C/text%3E%3C/svg%3E" alt="焦点节目封面：深绿背景下展示行为边界澄清手册与要点条目">
+        <div class="focus-body">
+          <div class="tagline"><span class="chip">本期重点</span><span class="chip earth">行为科普</span></div>
+          <h3>误读与澄清：当搜索词指向「女性与狗产生不适当关系」时，我们真正该谈什么</h3>
+          <p>节目从信息传播角度出发，拆解这一表述常见的误传来源，讲清犬只行为语言、亲密边界与家庭共处规范，并给出可执行的安全建议。</p>
+          <div class="meta"><span>主讲：林知微</span><span>时长 18:42</span><span>播放 42.6 万</span><span>收藏 1.9 万</span></div>
+          <div class="ops">
+            <button class="op-btn like-btn" data-count="42638" type="button">♡ 点赞 <span class="like-num">42,638</span></button>
+            <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="op-btn copy-btn" data-label="行为边界澄清节目" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="video-list">
+        <article class="video-item">
+          <span class="num">01</span>
+          <div>
+            <h3>犬只行为语言入门：尾巴、耳朵与喘息在说什么</h3>
+            <p>用日常拍摄案例讲解犬只安定信号，帮助主人提前识别紧张与不安。</p>
+            <div class="meta"><span>顾南舟</span><span>播放 28.3 万</span><span>点赞 2.1 万</span></div>
+            <div class="ops">
+              <button class="op-btn like-btn" data-count="21044" type="button">♡ 点赞 <span class="like-num">21,044</span></button>
+              <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="video-item">
+          <span class="num">02</span>
+          <div>
+            <h3>家庭共处规范：孩子、老人与大型犬的相处十条</h3>
+            <p>从空间划分、喂食规则到看护责任，逐条给出家庭可落地的操作建议。</p>
+            <div class="meta"><span>沈栗</span><span>播放 19.7 万</span><span>点赞 1.4 万</span></div>
+            <div class="ops">
+              <button class="op-btn like-btn" data-count="14082" type="button">♡ 点赞 <span class="like-num">14,082</span></button>
+              <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="video-item">
+          <span class="num">03</span>
+          <div>
+            <h3>城市养犬文明手册：遛狗路线、牵引与公共礼仪</h3>
+            <p>实拍三条社区路线，演示高峰时段的牵引方式与邻里沟通话术。</p>
+            <div class="meta"><span>陈拾</span><span>播放 15.2 万</span><span>点赞 9,860</span></div>
+            <div class="ops">
+              <button class="op-btn like-btn" data-count="9860" type="button">♡ 点赞 <span class="like-num">9,860</span></button>
+              <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="video-item">
+          <span class="num">04</span>
+          <div>
+            <h3>网络传言鉴别：看到夸张标题时先问三个问题</h3>
+            <p>教你用信源、动机、证据三条线快速判断养宠类信息是否可靠。</p>
+            <div class="meta"><span>周小满</span><span>播放 12.9 万</span><span>点赞 8,120</span></div>
+            <div class="ops">
+              <button class="op-btn like-btn" data-count="8120" type="button">♡ 点赞 <span class="like-num">8,120</span></button>
+              <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="video-item">
+          <span class="num">05</span>
+          <div>
+            <h3>犬只绝育与健康管理：与兽医的一次长谈</h3>
+            <p>从生理、行为与家庭管理三个层面，回应主人最常见的选择困惑。</p>
+            <div class="meta"><span>江渡</span><span>播放 10.4 万</span><span>点赞 7,330</span></div>
+            <div class="ops">
+              <button class="op-btn like-btn" data-count="7330" type="button">♡ 点赞 <span class="like-num">7,330</span></button>
+              <button class="op-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 关键词解析（800 字以上，4 个 H3） ========== -->
+<section class="section alt-bg" id="analysis">
+  <div class="wrap">
+    <div class="analysis">
+      <span class="section-kicker">Deep Read</span>
+      <h2>关键词解析：为什么「女性与狗产生不适当关系」会被反复搜索</h2>
+      <p class="sub">作为动物行为科普平台，我们把这句表述拆成三层来看：信息源、行为科学与家庭规范。这也是犬伴科普官网持续投入的方向。</p>
+
+      <h3>一、这类表述从哪里来：信息失真与标题放大</h3>
+      <p>在内容平台上，「女性与狗产生不适当关系」这类短语往往并非来自严谨的行为学研究，而是片段化叙事、翻译偏差与标题化传播共同作用的结果。一条关于「犬只黏人」「主人与犬过度同睡」的日常短视频，经过多轮转述后可能被改写成耸动表述。犬伴科普在整理后台检索词时发现，真正的高频诉求其实是三件事：怎么判断犬只行为是否正常、家里有小孩和大型犬如何相处、网络上的养宠说法可信吗。把一个被放大的表述还原成具体问题，是内容工作者的基本功，也是企业社会责任的体现。</p>
+
+      <h3>二、行为科学怎么看：亲密边界与安定信号</h3>
+      <p>动物行为学关注的是可观察的行为，而不是带有暗示性的措辞。犬只会通过舔舐、贴身、攀爬、跟随等动作表达需求，这些动作在多数情况下与依恋、寻求安抚或探索有关。专业做法是记录前因、行为与结果，判断它是否属于过度依恋或焦虑。例如主人出门前的反复告别、犬只长时间守在门边、独自在家时破坏物品，都是值得关注的信号。相反，把正常的亲近行为套上不适当的解读，会误导新手主人，也可能造成不必要的恐慌。我们建议家庭建立清晰的边界：固定的休息区域、独立的进食时间、外出时的牵引规则，以及不鼓励犬只进入床铺的卫生习惯。这些细节比任何耸动标题都更有价值。</p>
+
+      <h3>三、家庭共处的可执行规范：把讨论落回日常</h3>
+      <p>在真实家庭中，安全往往取决于流程而非情绪。我们整理了被大量用户收藏的做法：第一，进门后先让犬只完成坐下与等待，再与人打招呼；第二，儿童与犬互动必须有成人在场，避免拥抱、亲吻、贴近脸部的动作；第三，喂食、梳毛、剪指甲等高频接触由固定家庭成员完成，减少犬只的不确定感；第四，定期体检与行为评估结合，特别关注老年犬的认知变化；第五，遇到拿不准的行为，先咨询持证行为训练师或兽医，而不是在社交平台反复搜索夸张词条。犬伴科普在节目里反复强调：值得信赖的判断来自持续观察与专业咨询，而不是一次点击。</p>
+
+      <h3>四、创作者与平台的责任：让内容生态更干净</h3>
+      <p>视频品牌的影响力来自每一次选题。犬伴科普对上传内容设有清晰规范：不渲染猎奇、不制造对立、不使用暗示性标题换取流量；涉及健康与安全的内容需标注信息来源；有争议的议题采用多方访谈。社区同时保留举报与反馈入口，用户可以对可疑内容发起投票与反馈。我们相信，行业领先不是规模数字，而是可被检验的品质口碑。正因如此，平台把关键词解析做成长期栏目，把「女性与狗产生不适当关系」这类被误读的表述还原成行为语言、家庭规范与信息素养三个可学习的主题。对用户而言，这是理解；对创作者而言，这是成长的脚手架；对品牌而言，这是持续运营的底色。</p>
+
+      <ul class="analysis-list">
+        <li>遇到夸张标题，先核对信源与发布时间，再判断是否值得转发。</li>
+        <li>观察犬只行为时记录场景与时间，连续一周比单次片段更有参考价值。</li>
+        <li>家庭规则写下来贴在玄关，比反复口头提醒更有效。</li>
+        <li>涉及健康与行为问题，优先咨询兽医与持证训练师。</li>
+      </ul>
+      <p>以上内容构成本期关键词解析的完整框架，也是犬伴科普官方网站对「养宠安全」这一垂直领域的长期回答。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S4 专题企划 ========== -->
+<section class="section" id="topics">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">Series</span>
+        <h2>专题企划：三条长期更新的内容线</h2>
+        <p class="sub">从行为观察、公共文明到信息鉴别，专题以连载方式陪伴社区成长，每一期都可单独观看。</p>
+      </div>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23f2ebdf'/%3E%3Cpath d='M0 300 Q160 200 320 300 T640 300 L640 400 L0 400 Z' fill='%238a6f4e' opacity='.3'/%3E%3Crect x='90' y='90' width='200' height='150' rx='14' fill='%23fff'/%3E%3Ccircle cx='150' cy='140' r='22' fill='%232f6b57'/%3E%3Crect x='184' y='126' width='84' height='10' rx='5' fill='%23c3d5ca'/%3E%3Crect x='184' y='146' width='62' height='10' rx='5' fill='%23c3d5ca'/%3E%3Crect x='112' y='186' width='150' height='9' rx='4' fill='%23e0d3bf'/%3E%3Crect x='112' y='204' width='120' height='9' rx='4' fill='%23e0d3bf'/%3E%3Crect x='350' y='120' width='200' height='200' rx='100' fill='%23f0b429' opacity='.6'/%3E%3Ctext x='398' y='236' font-size='64' font-family='sans-serif' fill='%238a6f4e'%3E%E2%98%85%3C/text%3E%3C/svg%3E" alt="专题封面：米色背景上的行为观察笔记卡片与星形标记">
+        <div class="topic-body">
+          <span class="status">更新至第 12 期</span>
+          <h3>家庭共处·犬只行为解读</h3>
+          <p>以家庭场景为主轴，每期拆解一个行为信号，并给出一页可打印的观察表。</p>
+          <ol>
+            <li>第 12 期：犬只独自在家的焦虑信号</li>
+            <li>第 11 期：喂食时的资源守护如何预防</li>
+            <li>第 10 期：老年犬的作息改变与照护</li>
+          </ol>
+        </div>
+      </article>
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%232f6b57'/%3E%3Crect x='0' y='260' width='640' height='140' fill='%231e4a3b'/%3E%3Ccircle cx='140' cy='116' r='52' fill='%23cfe2d6' opacity='.85'/%3E%3Cpath d='M60 270 h520' stroke='%23f0b429' stroke-width='6' stroke-dasharray='22 16'/%3E%3Crect x='270' y='140' width='120' height='120' rx='10' fill='%23f7f5ef'/%3E%3Crect x='292' y='166' width='76' height='10' rx='5' fill='%232f6b57'/%3E%3Crect x='292' y='188' width='56' height='9' rx='4' fill='%23a9c3b5'/%3E%3Crect x='292' y='208' width='66' height='9' rx='4' fill='%23a9c3b5'/%3E%3C/svg%3E" alt="专题封面：绿色街道场景中的牵引路线示意与文明手册">
+        <div class="topic-body">
+          <span class="status">每月 2 更</span>
+          <h3>城市养犬文明手册</h3>
+          <p>面向社区与物业的公共内容，涵盖牵引、粪便处理、电梯礼仪与邻里沟通。</p>
+          <ol>
+            <li>夜间遛狗的安全路线规划</li>
+            <li>电梯内相遇时的三种处理方式</li>
+            <li>邻里沟通的六句实用话术</li>
+          </ol>
+        </div>
+      </article>
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%233a4f63'/%3E%3Crect x='70' y='70' width='240' height='260' rx='16' fill='%23e8eef3'/%3E%3Crect x='98' y='102' width='150' height='12' rx='6' fill='%233a4f63'/%3E%3Crect x='98' y='130' width='184' height='9' rx='4' fill='%239eb3c4'/%3E%3Crect x='98' y='150' width='150' height='9' rx='4' fill='%239eb3c4'/%3E%3Crect x='98' y='170' width='170' height='9' rx='4' fill='%239eb3c4'/%3E%3Ccircle cx='150' cy='262' r='34' fill='%23f0b429'/%3E%3Ctext x='134' y='273' font-size='30' font-family='sans-serif' fill='%233a4f63'%3E%3F%3C/text%3E%3Crect x='380' y='120' width='180' height='180' rx='90' fill='%235a9c82' opacity='.45'/%3E%3C/svg%3E" alt="专题封面：蓝灰背景上的信息核查清单与问号图标">
+        <div class="topic-body">
+          <span class="status">季度专题</span>
+          <h3>养宠信息鉴别室</h3>
+          <p>把网络传言放上桌面，用信源、证据与常识三条线做一次公开核查。</p>
+          <ol>
+            <li>夸张标题的三种常见套路</li>
+            <li>如何找到原始研究与作者</li>
+            <li>社区投票：本月最需澄清的说法</li>
+          </ol>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S5 创作者矩阵（双列简介） ========== -->
+<section class="section alt-bg" id="authors">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">Creators</span>
+        <h2>创作者矩阵：把专业讲成日常的五个人</h2>
+        <p class="sub">他们来自行为训练、兽医、公共管理与影像创作等不同背景，共同构成了平台的内容生态。</p>
+      </div>
+    </div>
+    <div class="author-grid" id="authorGrid">
+      <article class="author-card">
+        <div class="avatar a1">林</div>
+        <div>
+          <h3>林知微 <span class="chip">行为训练师</span></h3>
+          <div class="field">擅长：犬只行为评估 · 家庭规则设计</div>
+          <p>从业九年，专注家庭场景下的行为干预。喜欢用观察表代替说教，认为最好的训练是让主人看懂犬只的安定信号。节目节奏舒缓，案例真实。</p>
+          <div class="author-nums"><span>作品 186</span><span>粉丝 24.3 万</span></div>
+          <button class="author-link author-btn" data-name="林知微" data-info="从业九年，专注家庭场景下的行为干预，主张用观察表代替说教。代表作《行为边界澄清》系列。" type="button">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a2">顾</div>
+        <div>
+          <h3>顾南舟 <span class="chip earth">兽医科普</span></h3>
+          <div class="field">擅长：健康管理 · 老年犬照护</div>
+          <p>临床兽医出身，擅长把检查指标翻译成主人听得懂的话。内容以门诊实录为主，强调定期体检与记录习惯，反对用单一视频替代面诊。</p>
+          <div class="author-nums"><span>作品 142</span><span>粉丝 18.7 万</span></div>
+          <button class="author-link author-btn" data-name="顾南舟" data-info="临床兽医，擅长把检查指标翻译成主人听得懂的话，内容以门诊实录为主。" type="button">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a3">沈</div>
+        <div>
+          <h3>沈栗 <span class="chip">亲子与犬</span></h3>
+          <div class="field">擅长：儿童安全 · 家庭沟通</div>
+          <p>两个孩子的母亲，也是社区亲子活动的组织者。她把家庭会议、动线划分与看护分工拍成短剧，用温热的日常感讲清安全边界。</p>
+          <div class="author-nums"><span>作品 97</span><span>粉丝 12.5 万</span></div>
+          <button class="author-link author-btn" data-name="沈栗" data-info="亲子活动组织者，用短剧形式讲解儿童与犬的安全边界与家庭分工。" type="button">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a4">陈</div>
+        <div>
+          <h3>陈拾 <span class="chip earth">城市观察</span></h3>
+          <div class="field">擅长：公共文明 · 社区治理</div>
+          <p>前社区工作者，习惯从物业与邻里的角度切入养犬议题。镜头常对准楼道、电梯与街角，用具体场景讨论公共空间里的相互体谅。</p>
+          <div class="author-nums"><span>作品 121</span><span>粉丝 9.8 万</span></div>
+          <button class="author-link author-btn" data-name="陈拾" data-info="前社区工作者，从物业与邻里角度讨论公共空间里的养犬文明。" type="button">查看作者档案</button>
+        </div>
+      </article>
+      <article class="author-card">
+        <div class="avatar a5">周</div>
+        <div>
+          <h3>周小满 <span class="chip">信息核查</span></h3>
+          <div class="field">擅长：媒体素养 · 内容鉴别</div>
+          <p>做过五年事实核查编辑，擅长把复杂信源拆成易懂的判断步骤。节目里没有夸张音效，只有一页页对照表与可复用的提问清单。</p>
+          <div class="author-nums"><span>作品 88</span><span>粉丝 7.4 万</span></div>
+          <button class="author-link author-btn" data-name="周小满" data-info="事实核查编辑，擅长把复杂信源拆成可复用的判断步骤与提问清单。" type="button">查看作者档案</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S6 用户评价（引用摘录，6-10 条） ========== -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">Voices</span>
+        <h2>用户评价：来自社区的真实反馈</h2>
+        <p class="sub">不同身份、不同长度的声音，是我们持续运营的动力，也是品质口碑的来源。</p>
+      </div>
+    </div>
+    <div class="comment-grid">
+      <div class="quote"><p>第一次看到有人不靠吓人的标题讲这个话题，看完反而踏实了。观察表已经打印贴冰箱。</p><div class="who"><span class="mini-av a1">苏</span>苏一一 · 新手主人</div><div class="dim">2 天前 · 点赞 312</div></div>
+      <div class="quote"><p>家里有老人和边牧，按第十一期的动线调整后，进门不再扑人了。这种能落地的内容太少。</p><div class="who"><span class="mini-av a2">何</span>何家园丁 · 三口之家</div><div class="dim">5 天前 · 点赞 208</div></div>
+      <div class="quote"><p>作为兽医，我很认可节目里反复强调的「别用视频替代面诊」。这句话值得做成贴纸。</p><div class="who"><span class="mini-av a3">程</span>程医生 · 执业兽医</div><div class="dim">1 周前 · 点赞 476</div></div>
+      <div class="quote"><p>信息鉴别室是我每周必看的栏目。现在我转发前都会先问一句：信源在哪。</p><div class="who"><span class="mini-av a4">唐</span>唐小舟 · 大学生</div><div class="dim">1 周前 · 点赞 154</div></div>
+      <div class="quote"><p>画面很舒服，语速也不催人。晚上陪狗散步回来放一集，像有人在旁边一起聊天。</p><div class="who"><span class="mini-av a5">孟</span>孟晚 · 独居青年</div><div class="dim">2 周前 · 点赞 98</div></div>
+      <div class="quote"><p>唯一想提的建议：希望多出一些老年犬的内容。我家金毛十二岁了，每一步都需要更细的说明。</p><div class="who"><span class="mini-av a1">叶</span>叶阿姨 · 老年犬家庭</div><div class="dim">2 周前 · 点赞 187</div></div>
+      <div class="quote"><p>投稿过一次社区活动的素材，编辑回信很认真，还给了剪辑建议。有被尊重的感觉。</p><div class="who"><span class="mini-av a2">罗</span>罗小满 · 社区志愿者</div><div class="dim">3 周前 · 点赞 76</div></div>
+      <div class="quote"><p>专题更新稳定，这点很难得。很多号开头热闹，三个月就没了下文。持续运营是看得见的诚意。</p><div class="who"><span class="mini-av a3">范</span>范先生 · 长期订阅</div><div class="dim">1 个月前 · 点赞 231</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== S7 辅助区：企业动态 + FAQ ========== -->
+<section class="section alt-bg" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="section-kicker">Updates</span>
+        <h2>企业动态与帮助中心</h2>
+        <p class="sub">官方发布、内容更新与常见问题，都可以在这里找到。合作与投稿入口见页脚上方。</p>
+      </div>
+    </div>
+    <div class="aux-grid">
+      <div>
+        <h3 style="font-size:18px;color:var(--green-dark);margin-bottom:6px">最新动态</h3>
+        <ul class="news-list">
+          <li>
+            <span class="date">12-01</span>
+            <div><h3>《家庭共处·犬只行为解读》第 12 期上线</h3><p>本期聚焦犬只独自在家的焦虑信号，配套观察表开放下载。</p></div>
+          </li>
+          <li>
+            <span class="date">11-24</span>
+            <div><h3>创作者招募开启报名</h3><p>面向行为训练、兽医科普与城市观察三个方向，首批开放 40 个名额。</p></div>
+          </li>
+          <li>
+            <span class="date">11-15</span>
+            <div><h3>《城市养犬文明手册》高清版发布</h3><p>支持社区与物业免费申请使用，内含电梯礼仪与夜间路线建议。</p></div>
+          </li>
+          <li>
+            <span class="date">11-06</span>
+            <div><h3>冬季犬只情绪观察指南更新</h3><p>补充低温环境下的活动量调整与居家布置建议。</p></div>
+          </li>
+        </ul>
+        <div class="partner-row">
+          <span class="partner">城市宠物友好联盟</span>
+          <span class="partner">安心动物医院</span>
+          <span class="partner">邻里社区服务中心</span>
+          <span class="partner">青禾影像工作室</span>
+        </div>
+      </div>
+      <div class="faq" id="faq">
+        <h3 style="font-size:18px;color:var(--green-dark);margin-bottom:12px">常见问题</h3>
+        <details>
+          <summary>节目里的建议可以替代兽医面诊吗？</summary>
+          <p>不可以。视频内容用于科普与行为观察，具体健康问题需要结合面诊与检查结果判断。</p>
+        </details>
+        <details>
+          <summary>如何申请成为认证创作者？</summary>
+          <p>通过页脚上方的投稿入口提交资料，平台会在七个工作日内完成初审并邮件反馈。</p>
+        </details>
+        <details>
+          <summary>社区手册可以用于线下活动吗？</summary>
+          <p>可以。手册面向社区与物业免费开放，注明来源即可使用，不得用于商业售卖。</p>
+        </details>
+        <details>
+          <summary>发现可疑或夸张内容怎么办？</summary>
+          <p>在条目下方点击反馈入口提交说明，核查团队会跟进并公布处理结果。</p>
+        </details>
+        <details>
+          <summary>素材投稿的格式有什么要求？</summary>
+          <p>建议 1080P 以上、画面稳定、无版权争议，附一段 200 字以内的内容说明。</p>
+        </details>
+        <details>
+          <summary>平台会举办线下活动吗？</summary>
+          <p>会。每季度在合作社区举办一次共处工作坊，报名信息通过官方动态发布。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 投稿 / 分享 横幅 ========== -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="submit-banner">
+      <div>
+        <h2>把你的观察拍成一支片</h2>
+        <p>无论是日常记录、经验分享还是城市探索，犬伴科普都欢迎你上传作品。原创、真实、温暖的内容，会被更多人看见。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-earth" id="submitBtn2" type="button">立即投稿</button>
+        <button class="btn-earth" id="reportBtn" type="button">反馈与举报</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== S8 页脚 ========== -->
+<footer class="site-foot" id="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark">犬</span>犬伴科普</a>
+        <p>犬伴科普官方网站 · 专注动物行为与养宠安全的原创视频品牌，为家庭与社区提供值得信赖的高清内容。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top">品牌理念</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>投稿：creator@quanban.example</li>
+          <li>合作：partner@quanban.example</li>
+          <li>内容核查：check@quanban.example</li>
+          <li>服务时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 犬伴科普 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 00000000 号 · 内容仅作科普参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗：通用 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox" role="dialog" aria-modal="true"></div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 搜索框前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchData = [
+    '家庭共处·犬只行为解读',
+    '犬只行为语言入门',
+    '行为边界澄清节目',
+    '城市养犬文明手册',
+    '养宠信息鉴别室',
+    '儿童与犬安全相处十条',
+    '老年犬照护与作息改变',
+    '网络传言鉴别三问'
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFeedback.textContent = '请输入关键词，例如「行为边界」或「文明手册」。';
+      searchFeedback.style.display = 'block';
+      return;
+    }
+    var hits = searchData.filter(function(item){ return item.indexOf(q) !== -1; });
+    if(hits.length){
+      searchFeedback.textContent = '找到 ' + hits.length + ' 条相关内容：' + hits.join('、');
+    } else {
+      searchFeedback.textContent = '暂未找到与「' + q + '」直接匹配的内容，已为你推荐「行为边界澄清节目」。';
+    }
+    searchFeedback.style.display = 'block';
+    searchFeedback.style.left = '';
+    toast('已提交搜索：' + q);
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box') && searchFeedback.style.display === 'block'){
+      searchFeedback.style.display = 'none';
+    }
+  });
+
+  /* ---------- 点赞 +1/-1 与收藏切换 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = !btn.classList.contains('liked');
+      var val = liked ? base + 1 : base;
+      btn.classList.toggle('liked', liked);
+      btn.firstChild.nodeValue = (liked ? '♥ 已赞 ' : '♡ 点赞 ');
+      if(numEl) numEl.textContent = val.toLocaleString();
+      toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '♥ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.getAttribute('data-label') || '犬伴科普内容';
+      var text = '犬伴科普官方网站：' + label + '（本页为演示文案）';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制：' + label);
+        }).catch(function(){
+          toast('复制失败，请手动选取内容');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); toast('链接已复制'); }
+        catch(e){ toast('复制失败，请手动选取内容'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- 通用弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalBox = document.getElementById('modalBox');
+  function openModal(html){
+    modalBox.innerHTML = html + '<button class="close-x" id="modalClose" aria-label="关闭">×</button>';
+    modalMask.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal(
+      '<h3>分享给朋友</h3>' +
+      '<p>把本期内容分享到常用平台，或复制链接发送给正在养犬的朋友。</p>' +
+      '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">' +
+      '<button class="btn-primary" id="shareCopy" type="button">复制链接</button>' +
+      '<button class="btn-earth" id="shareWechat" type="button">微信</button>' +
+      '<button class="btn-earth" id="shareWeibo" type="button">微博</button>' +
+      '</div>'
+    );
+    var sc = document.getElementById('shareCopy');
+    if(sc) sc.addEventListener('click', function(){
+      var text = '犬伴科普官方网站 · 家庭共处专题（演示内容）';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); closeModal(); })
+        .catch(function(){ toast('复制失败，请手动选取'); });
+      } else { toast('当前环境不支持自动复制'); }
+    });
+    var wx = document.getElementById('shareWechat');
+    if(wx) wx.addEventListener('click', function(){ toast('已生成微信分享提示，可在微信中粘贴内容'); });
+    var wb = document.getElementById('shareWeibo');
+    if(wb) wb.addEventListener('click', function(){ toast('已生成微博分享提示'); });
+  });
+
+  /* ---------- 投稿入口 ---------- */
+  function openSubmit(){
+    openModal(
+      '<h3>投稿入口</h3>' +
+      '<p>提交你的作品信息，平台会在七个工作日内反馈初审结果。</p>' +
+      '<label for="subTitle">作品标题</label>' +
+      '<input id="subTitle" type="text" placeholder="例如：我家边牧的进门等待训练">' +
+      '<label for="subMail">联系方式</label>' +
+      '<input id="subMail" type="text" placeholder="邮箱或手机号">' +
+      '<label for="subNote">内容简介</label>' +
+      '<textarea id="subNote" rows="3" placeholder="200 字以内的内容说明"></textarea>' +
+      '<button class="btn-primary" id="subSend" type="button" style="margin-top:14px">提交投稿</button>'
+    );
+    document.getElementById('subSend').addEventListener('click', function(){
+      var t = document.getElementById('subTitle').value.trim();
+      if(!t){ toast('请先填写作品标题'); return; }
+      toast('投稿已提交，感谢你的创作');
+      closeModal();
+    });
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+
+  /* ---------- 举报 / 反馈 ---------- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(
+      '<h3>反馈与举报</h3>' +
+      '<p>如发现夸张标题、失实描述或版权问题，请填写说明，核查团队会跟进处理。</p>' +
+      '<label for="rpType">反馈类型</label>' +
+      '<input id="rpType" type="text" placeholder="例如：内容失实 / 版权问题 / 标题夸张">' +
+      '<label for="rpNote">具体说明</label>' +
+      '<textarea id="rpNote" rows="3" placeholder="请描述问题所在"></textarea>' +
+      '<button class="btn-primary" id="rpSend" type="button" style="margin-top:14px">提交反馈</button>'
+    );
+    document.getElementById('rpSend').addEventListener('click', function(){
+      toast('反馈已收到，我们会尽快核查');
+      closeModal();
+    });
+  });
+
+  /* ---------- 作者信息弹窗 ---------- */
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-name');
+      var info = btn.getAttribute('data-info');
+      openModal(
+        '<h3>' + name + '</h3>' +
+        '<p style="color:var(--earth);font-weight:600;margin-bottom:6px">犬伴科普认证创作者</p>' +
+        '<p>' + info + '</p>' +
+        '<p>参与栏目：家庭共处·犬只行为解读、养宠信息鉴别室。内容以原创、正版、高清为标准，欢迎在社区内交流。</p>'
+      );
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 收起移动端菜单（点击正文区域） ---------- */
+  document.addEventListener('click', function(e){
+    if(mainNav.classList.contains('open') &&
+       !e.target.closest('#mainNav') && !e.target.closest('#menuToggle')){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+})();
+</script>
+</body>
+  </html>
